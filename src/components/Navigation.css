@@ -1,0 +1,38 @@
+.bottom-nav {
+  position: absolute; /* Using absolute inside the app-container instead of fixed */
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: var(--nav-height);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  z-index: 1000;
+  border-bottom-left-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  height: 100%;
+  color: var(--text-secondary);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-item:active {
+  transform: scale(0.9);
+}
+
+.nav-item.active {
+  color: var(--text-primary);
+}
+
+.nav-item.active .nav-icon {
+  fill: var(--text-primary);
+  stroke: var(--text-primary);
+  /* lucide-react sets fill="none" and stroke="currentColor" by default, modifying fill makes some icons look "solid" */
+}

@@ -1,0 +1,165 @@
+.profile-page {
+  padding-top: 10px;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profile-username {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.settings-btn {
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 15px;
+}
+
+.profile-avatar {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--text-secondary);
+  padding: 3px;
+}
+
+.profile-stats {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-count {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.profile-bio {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.bio-link {
+  color: #e0f8ff;
+  font-weight: 600;
+  display: block;
+  margin-top: 4px;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.edit-profile-btn, .share-profile-btn {
+  flex: 1;
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+  font-weight: 600;
+  padding: 8px 0;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.edit-profile-btn:active, .share-profile-btn:active {
+  background-color: var(--border-color);
+}
+
+.profile-tabs {
+  display: flex;
+  border-top: 1px solid var(--border-color);
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.tab {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 12px 0;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.tab.active {
+  color: var(--text-primary);
+  border-top: 2px solid var(--text-primary);
+  margin-top: -1px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.grid-item {
+  aspect-ratio: 1;
+  background-color: var(--bg-tertiary);
+  overflow: hidden;
+  position: relative;
+}
+
+.grid-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.delete-post-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background-color: var(--glass-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  border-radius: 50%;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+  opacity: 0.8;
+  transition: opacity 0.2s, background-color 0.2s, transform 0.1s;
+}
+
+.delete-post-btn:hover {
+  opacity: 1;
+  background-color: rgba(255, 77, 77, 0.8);
+  border-color: #ff4d4d;
+}
+
+.delete-post-btn:active {
+  transform: scale(0.9);
+}
